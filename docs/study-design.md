@@ -33,6 +33,8 @@ Fixed 2PL parameters from the 688-person calibration sample are then applied to 
 
 ## Interpretation limits
 
-The conventional score is hits minus false alarms. The 2PL EAP estimate models author recognition, not the number of books read. Fixed calibration is not an independent full-sample refit. Demographic comparisons are descriptive and unadjusted. The published 67-name instrument and the 98-author reanalysis list are related stages of the same adaptation, not two unrelated tests.
+The conventional score is hits minus false alarms. The 2PL EAP estimate models author recognition, not the number of books read. Fixed calibration is not an independent full-sample refit. Demographic comparisons are descriptive and unadjusted. The published 67-name instrument and the reanalysis pool of 98 authors and 104 foils are related stages of the same adaptation, not two unrelated tests. The 67-name form is the published instrument. The current psychometric reanalysis uses the larger screened pretest pool.
+
+Researchers using the Russian Author Recognition Test or its item lists should cite the 2023 publication. DOI: [https://doi.org/10.21638/spbu09.2023.412](https://doi.org/10.21638/spbu09.2023.412).
 
 See the [fixed calibration audit](FIXED_CALIBRATION_AND_RELEASE_AUDIT.md) for numerical checks and the archived corrected-score discrepancy.

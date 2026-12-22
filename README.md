@@ -18,7 +18,9 @@ The conventional score is hits minus false alarms. The IRT analysis uses the pat
 
 The 2020 pretest was collected from 14 January to 5 February 2020. The local source file contains 1,035 records. After response-quality screening, 1,010 records remained. Nine records with invalid numeric ages and 93 underage records were then excluded, leaving 908 adults. Descriptive analyses use those 908 adults, 98 author names and 104 foils. Calibration uses the 688 adults who selected at most five foils. Fixed item parameters are then applied to all 908 adults.
 
-The published 2023 study analysed an 800-record extract from the same 2020 collection and retained 723 adults. All 800 records in that extract are present in the 1,035-record reanalysis source. The published instrument contains 67 author names.
+The published 2023 study analysed an 800-record extract from the same 2020 collection and retained 723 adults. All 800 records in that extract are present in the 1,035-record reanalysis source.
+
+The published 2023 instrument contains 67 author names. The current reanalysis uses the screened pretest pool of 98 authors and 104 foils. These are related stages of the same adaptation: the 67-name form was selected from the larger author pool, and the reanalysis reports the full screened pool.
 
 A later ART and PISA collection was carried out in 2022. Those records are not part of the current IRT reanalysis.
 
@@ -47,7 +49,7 @@ reports/                        Aggregate inputs used by the research report
 results/                        Public item-level descriptive tables and figures
 archive/                        Earlier analysis packages
 scripts/                        Screening, EDA, dimensionality, IRT and scoring scripts
-data/                           Public item keys
+data/                           Public author and foil item keys
 ```
 
 Participant-level files are kept locally and are not part of the public tree.
@@ -66,7 +68,9 @@ Participant-level data are not distributed.
 - Moore, M., & Gordon, P. C. (2015). Reading ability and print exposure: Item response theory analysis of the Author Recognition Test. *Behavior Research Methods, 47*, 1095–1109. https://doi.org/10.3758/s13428-014-0534-3
 - Published 67-name instrument: https://osf.io/jex36
 
-The original Moore and Gordon instrument, the published Russian item lists, and third-party articles are cited here. They are not redistributed as source files.
+The original Moore and Gordon instrument and third-party articles are cited here. They are not redistributed as source files. The public repository includes the 98-author and 104-foil item keys and the corresponding item-level tables used in the reanalysis.
+
+Researchers using the Russian Author Recognition Test or its item lists should cite the 2023 publication. DOI: [https://doi.org/10.21638/spbu09.2023.412](https://doi.org/10.21638/spbu09.2023.412).
 
 ## Citation
 

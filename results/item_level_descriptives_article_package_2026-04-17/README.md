@@ -29,8 +29,10 @@ Source data: `data/stepwise_cleaned_versions/03_participant_demographics_normali
 | B — full foil table | `appendix_b_full_foil_selection_rates.csv` | Replication |
 | C — item flags | `appendix_c_multi_threshold_item_flag_matrix.csv`, `appendix_c_flag_rule_counts.csv` | Diagnostics |
 | D — false-alarm bins | `appendix_d_false_alarm_count_bins.csv`, `appendix_d_false_alarm_count_histogram.{png,pdf}` | Supporting |
-| Supporting (not in short placement list) | `appendix_supporting_*` paired scatter & genre bar charts (static + HTML) | Extra visuals |
+| Supporting (not in short placement list) | Genre bar charts; paired-score scatters are not distributed | Extra visuals |
 
 ## Reproducibility
 
 Notebook export cell is canonical. `scripts/eda/10_export_article_package.py` may lag; align it after changing this layout.
+
+Researchers using the Russian Author Recognition Test or its item lists should cite the 2023 publication. DOI: [https://doi.org/10.21638/spbu09.2023.412](https://doi.org/10.21638/spbu09.2023.412).
