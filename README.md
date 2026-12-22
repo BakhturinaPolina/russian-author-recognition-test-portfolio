@@ -1,0 +1,84 @@
+# Russian Author Recognition Test (ART)
+
+The Author Recognition Test estimates print exposure from recognition of authors’ names. Participants mark names they recognise in a list that also contains non-author foils. Selecting a foil is a false alarm.
+
+A test written for English-speaking readers cannot simply be translated, because the names people encounter depend on their literary environment. The Russian adaptation therefore used a new list of authors and plausible foils. The 2023 publication selected a 67-name version from that work ([Chernova & Bakhturina, 2023](https://doi.org/10.21638/spbu09.2023.412)).
+
+This repository reports a later psychometric reanalysis of the Russian instrument. It asks whether recognition can be summarised by one dimension, how precisely the test measures readers at different levels of exposure, and how conventional scoring compares with item response theory (IRT). The published study and the reanalysis are distinct: sample overlap has not been established.
+
+**[Open the interactive research report](docs/index.html)**
+
+## Research background
+
+Recognition is treated as a proxy for exposure to print, not as a count of books read. Moore and Gordon (2015) showed that IRT can describe English ART items by difficulty and discrimination ([doi:10.3758/s13428-014-0534-3](https://doi.org/10.3758/s13428-014-0534-3)). The Russian reanalysis applies the same modelling logic to the local item pool.
+
+The conventional score is hits minus false alarms. The IRT analysis uses the pattern of author endorsements to estimate a latent recognition score, θ, with a two-parameter logistic (2PL) model.
+
+## Data and study design
+
+The published 2023 study recruited 800 participants and retained 723 after age, missing-response and foil screening. The published instrument contains 67 author names.
+
+The reanalysis starts from 1,010 post-QC records. Nine records with invalid numeric ages and 93 underage records were excluded, leaving 908 adults. Descriptive analyses use those 908 adults, 98 author names and 104 foils. Calibration uses the 688 adults who selected at most five foils. Fixed item parameters are then applied to all 908 adults.
+
+The pretest list contained 213 names (105 authors and 108 foils). After item screening, the reanalysis list contained 202 names.
+
+See [study design and sample lineage](docs/study-design.md).
+
+## Analytical approach
+
+1. **Test structure.** Item statistics and factor analyses assess whether recognition can be summarised by a single dimension. Current evidence supports a dominant factor, with residual misfit. Full-sample dimensionality remains open.
+2. **Item calibration.** A 2PL model estimates difficulty and discrimination for each of the 98 authors in the 688-person calibration sample.
+3. **Reader scoring.** Those item parameters stay fixed when scoring all 908 adults, placing participants on a common scale. Demographic comparisons in the report are descriptive and unadjusted.
+
+Exploratory group differences are not confirmatory findings.
+
+## Repository structure
+
+```
+README.md
+CITATION.cff
+docs/index.html                 Interactive editorial report
+docs/                           Study design and audit notes
+reports/                        Aggregate inputs and report rebuild sources
+results/                        Public item-level descriptive tables and figures
+archive/                        Earlier analysis packages
+scripts/                        Preparation, EDA, dimensionality, IRT and report scripts
+data/                           Public item keys and aggregate processed figures
+```
+
+Participant-level files are kept locally and are not part of the public tree.
+
+## Reproducibility and data availability
+
+The public repository includes analysis scripts, item-level aggregates, archived model summaries and the interactive report. The report can be opened locally without participant data.
+
+To rebuild the earlier aggregate HTML report from the saved estimates:
+
+```bash
+python3 scripts/report/build_art_research_report.py
+```
+
+That command writes `reports/art_research_report_final.html`. The canonical portfolio report is `docs/index.html`.
+
+Repeating cleaning, calibration or scoring requires restricted participant responses and the Python and R environments. The public materials support inspection of the reported aggregates and reconstruction of the item curves from the published 2PL parameters. They do not support a full reproduction of the original participant-level analysis.
+
+Participant data must remain private. GitHub Pages is not enabled.
+
+## Publications and references
+
+- Chernova, D. A., & Bakhturina, P. V. (2023). Method of print exposure assessment: Application in psycholinguistics and adaptation for the Russian language. *Vestnik of Saint Petersburg University. Language and Literature, 20*(4), 872–887. https://doi.org/10.21638/spbu09.2023.412
+- Moore, M., & Gordon, P. C. (2015). Reading ability and print exposure: Item response theory analysis of the Author Recognition Test. *Behavior Research Methods, 47*, 1095–1109. https://doi.org/10.3758/s13428-014-0534-3
+- Published 67-name instrument: https://osf.io/jex36
+
+The original Moore and Gordon instrument, the published Russian item lists, and third-party articles are cited here. They are not redistributed as source files.
+
+## Citation
+
+Please cite this repository when using its software, and cite the 2023 adaptation separately. See [CITATION.cff](CITATION.cff).
+
+## Documentation
+
+- [Study design and sample lineage](docs/study-design.md)
+- [Fixed calibration and release audit](docs/FIXED_CALIBRATION_AND_RELEASE_AUDIT.md)
+- [Public materials review](docs/portfolio-audit.md)
+- [Report evidence map](docs/REPORT_EVIDENCE_MAP.md)

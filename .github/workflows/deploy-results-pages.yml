@@ -1,0 +1,18 @@
+# DISABLED 2026-12-14 — privacy release blocker.
+# Previous workflow auto-published results/** (including interactive paired-score
+# scatters with per-participant points) to GitHub Pages on every push to main.
+# Do not restore the push trigger until participant-level exports are removed
+# from results/ and a disclosure review has cleared public hosting.
+name: Deploy Results to GitHub Pages (DISABLED)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  disabled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse deploy
+        run: |
+          echo "DISABLED: results/ must not be published to GitHub Pages while participant-level interactive exports exist."
+          exit 1

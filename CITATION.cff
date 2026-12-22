@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its software. Cite the original adaptation separately."
+title: "Russian Author Recognition Test: Psychometric Reanalysis"
+type: software
+authors:
+  - family-names: Bakhturina
+    given-names: Polina
+repository-code: "https://github.com/BakhturinaPolina/russian-author-recognition-test-portfolio"
+references:
+  - type: article
+    authors:
+      - family-names: Chernova
+        given-names: Daria
+      - family-names: Bakhturina
+        given-names: Polina
+    title: "Method of print exposure assessment: Application in psycholinguistics and adaptation for the Russian language"
+    journal: "Vestnik of Saint Petersburg University. Language and Literature"
+    year: 2023
+    volume: 20
+    issue: 4
+    start: 872
+    end: 887
+    doi: 10.21638/spbu09.2023.412
+  - type: article
+    authors:
+      - family-names: Moore
+        given-names: Margaret
+      - family-names: Gordon
+        given-names: Peter C.
+    title: "Reading ability and print exposure: Item response theory analysis of the Author Recognition Test"
+    journal: "Behavior Research Methods"
+    year: 2015
+    volume: 47
+    start: 1095
+    end: 1109
+    doi: 10.3758/s13428-014-0534-3

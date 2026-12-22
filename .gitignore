@@ -1,0 +1,132 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archive (fully ignored)
+archive/**
+
+# Data files (no open access on GitHub)
+*.csv
+*.xls
+*.xlsx
+
+# Psychometrics (R scripts / local)
+psychometrics/
+scripts/psychometrics/
+
+# R / renv / conda environment artifacts
+renv/library/
+renv/staging/
+renv/python/
+renv/sandbox/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Translation cache (regeneratable; speeds up merge script re-runs)
+data/processed/translate_cache_merge.json
+
+# LaTeX / docs (build outputs, local reports)
+latex/
+references/
+docs/references/
+docs/russian_art_research_report.md
+docs/PISA_files_analysis.md
+scripts/build_latex.py
+
+# Local / secrets
+.env
+.env.local
+*.key
+
+# Analysis outputs and processed data (local/regeneratable)
+data/
+data/processed/art_cleaned/
+
+# Allow ONLY non-person dimensionality inputs (item keys + manifest) for R stage.
+# Person-level response matrices / demographics / summaries stay local (covered by *.csv).
+!data/
+!data/stepwise_cleaned_versions/
+!data/stepwise_cleaned_versions/05_dimensionality_inputs/
+!data/stepwise_cleaned_versions/05_dimensionality_inputs/ART_pretest_(for Castano)_EN__dimensionality_input__author_item_key.csv
+!data/stepwise_cleaned_versions/05_dimensionality_inputs/ART_pretest_(for Castano)_EN__dimensionality_input__foil_item_key.csv
+!data/stepwise_cleaned_versions/05_dimensionality_inputs/ART_pretest_(for Castano)_EN__dimensionality_input__manifest.csv
+
+# Interactive HTML that embeds per-participant score coordinates
+**/interactive_paired_scores_scatter.html
+**/appendix_supporting_interactive_paired_scores_scatter.html
+
+# accidental shell-redirect artifact (pip install ... >=2.0.1); never track
+=2.0.1
+
+# Local visual QA captures (keep outside the public tip)
+reports/qa/screenshots/
+
+# Aggregate-only portfolio inputs (no participant rows)
+!reports/
+!reports/aggregate/
+!reports/aggregate/*.csv
+!reports/aggregate/*.json
+
+# Individual-coordinate plots (local only)
+**/*paired_scores_scatter_colored_by_fa.*
+**/figure_corrected_art_vs_theta_scatter.*
+**/figure_score_scatterplot_matrix.*
+**/figure_theta_vs_se_scatter.*
+**/figure_theta_qq_plot.*
+*.pem
+
+# Local leftover report versions and QA notes
+reports/art_research_report_v11.html
+reports/qa/
+
+# Local-only research data and exports. Tracked public files remain tracked.
+data/raw/
+data/processed/**
+!data/processed/.gitkeep
+!data/processed/results/
+!data/processed/results/**
+data/unique_participant_samples/
+data/stepwise_cleaned_versions_strict_fa/
+data/data to inspect/
+scripts/data_prep/.cache/
+scripts/data_prep/06_art_prestest_xlsx_to_csv.py
+scripts/data_prep/07_qualtrics_art_sample_translate_en.py
+scripts/data_prep/08_qualtrics_art_image_headers_ocr.py
+scripts/data_prep/09_qualtrics_sample514_two_row_for_eda_06_07.py
+scripts/data_prep/_translate_utils.py
+scripts/data_prep/retained_names_csv_to_ru.py
+scripts/item_selection_decisions/
+results/dimensionality_check_article_package_2026-04-06/
+results/exclusion_decision_validation_article_package_2026-04-06/
+results/irt_item_calibration_article_package_2026-04-06/
+results/item_selection_decisions_2026-05-01/
+results/participant_demographics_eda_article_package_2026-04-06/
+results/participant_level_checks_article_package_2026-04-06/
+results/person_scoring_article_package_2026-04-06/
