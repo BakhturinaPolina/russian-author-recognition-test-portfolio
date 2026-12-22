@@ -109,9 +109,6 @@ reports/qa/
 # Local-only research data and exports. Tracked public files remain tracked.
 data/raw/
 data/processed/**
-!data/processed/.gitkeep
-!data/processed/results/
-!data/processed/results/**
 data/unique_participant_samples/
 data/stepwise_cleaned_versions_strict_fa/
 data/data to inspect/

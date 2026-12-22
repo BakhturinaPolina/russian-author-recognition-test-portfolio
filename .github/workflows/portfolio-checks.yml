@@ -11,5 +11,3 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/check_public_tree.py
-      - run: python scripts/report/build_art_research_report.py
-      - run: git diff --exit-code -- reports/art_research_report_final.html

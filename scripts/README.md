@@ -1,30 +1,19 @@
 # Scripts
 
-Analysis and data preparation scripts. Data is read from `../data/raw/` (and project root where noted); derived outputs go to `../data/processed/`.
+These scripts and notebooks are the public record of the analytical workflow. Participant-level inputs remain private. The public notebooks begin with screening of the 2020 pretest and continue through exploratory, psychometric, and scoring steps.
 
-## Layout
+## Canonical stages
 
-- **data_prep/** — ETL: build and translate datasets
-  - `extract_author_metadata.py` — Author metadata from ODS → CSV/JSON (reads `archive/67_avtorov_rus.ods`, `archive/98_avtorov_rus.ods`; `data/raw/ART_pretest_merged_EN.xlsx`).
-  - `translate_art_dataset.py` — Translate single ART Excel RU→EN (default: `data/raw/pretest_dataset_ART_only.xlsx` → `data/processed/pretest_dataset_ART_only_EN.xlsx`).
-  - `merge_and_translate_art.py` — Merge 800 + 1,035 ART exports and translate; writes to `data/raw/ART_pretest_merged_EN.xlsx`.
-  - `_translate_utils.py` — Shared helpers for translation (used by the two scripts above).
-- **analysis/** — Notebooks and one-off analyses
-  - `pisa_analysis.ipynb` — ART+PISA analysis. Expects `PISA/` at project root; run with cwd = `scripts/analysis`. Writes to `data/processed/pisa_analysis/`.
-- **psychometrics/** — R / test construction
-  - `testconstruction.r` — Workshop script (psychometrics, ELFE example). Not ART-specific; adjust paths and `data.RData` as needed.
+| Stage | Files |
+|---|---|
+| Participant screening and exclusion checks | `eda/06_participant_level_checks.ipynb`, `eda/07_exclusion_decision_validation.ipynb` |
+| Item-level descriptives | `eda/08_item_level_descriptives.ipynb`, `eda/10_export_article_package.py` |
+| Demographics | `eda/09_participant_demographics_eda.ipynb` |
+| Dimensionality | `dimensionality_analysis/11_dimensionality_unidimensionality_check.ipynb`, `12_export_article_package.R` |
+| IRT calibration | `irt_analysis/13_irt_item_calibration.ipynb`, `14_export_article_package.R` |
+| Person scoring | `irt_analysis/15_person_scoring.ipynb`, `16_export_article_package.R`, `16_score_full_fixed_calibration.py` |
+| Article packages | `article_exports/` |
 
-## Run order (data_prep)
+See [ANALYSIS_STAGE_NOTEBOOK_MAP.md](ANALYSIS_STAGE_NOTEBOOK_MAP.md) for the intended sample at each stage.
 
-1. `python scripts/data_prep/extract_author_metadata.py` (requires ODS files and `ART_pretest_merged_EN.xlsx` in place).
-2. `python scripts/data_prep/translate_art_dataset.py` and/or `python scripts/data_prep/merge_and_translate_art.py` as needed.
-
-Run from **project root** so paths resolve correctly.
-
-## Dependencies
-
-```bash
-pip install -r scripts/requirements.txt
-```
-
-R scripts in `psychometrics/` need R packages: `psych`, `difR`, `TAM`, `eRm`, `cNORM`, `lavaan`, `semTools`, `openxlsx` (see comments in `testconstruction.r`).
+Repeating the participant-level steps requires restricted local data. The public repository does not include those response files.

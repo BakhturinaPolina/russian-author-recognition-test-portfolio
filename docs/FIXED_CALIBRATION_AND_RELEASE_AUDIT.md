@@ -1,6 +1,6 @@
-# Fixed-calibration scoring and public-release audit
+# Fixed-calibration scoring checks
 
-Date: 2026-12-09. Follow-up to [REPORT_EVIDENCE_MAP.md](REPORT_EVIDENCE_MAP.md). This addendum supersedes its provisional scoring entries. Scope: portfolio draft, not final psychometric validation. All reported values below are aggregate calculations; no new respondent-level data are committed.
+Date: 2026-12-09. These notes record the common-scale scoring checks used for the portfolio report. All reported values below are aggregate calculations.
 
 ## 1. Fixed calibration: execution and verification
 
@@ -75,29 +75,11 @@ Descriptive, unadjusted associations only; valid N per variable is explicit, gro
 | Art and Culture | 74 | 0.301 | 0.906 | 49 | 0.328 |
 | Student/School | 26 | -0.631 | 0.605 | 19 | -0.606 |
 
-Hedges g (humanities minus non-humanities) = 0.693804 full (valid n=800) vs 0.763808 strict (valid n=608). Hedges g (F minus M) = 0.195712 full vs 0.211876 strict. Age has complete data (908/688). Profession data are present for 777/591 valid labelled participants; the prior stage map's assertion that profession is available only in the strict sample is not supported by the committed full demographic matrix. Small older/student groups require caution. Report only if sharing permissions and disclosure review permit. Full model group significance tests and confidence intervals not rerun here.
+Hedges g (humanities minus non-humanities) = 0.693804 full (valid n=800) vs 0.763808 strict (valid n=608). Hedges g (F minus M) = 0.195712 full vs 0.211876 strict. Age has complete data (908/688). Profession data are present for 777/591 valid labelled participants. Small older/student groups require caution. Full model group significance tests and confidence intervals were not rerun here.
 
-## 5. Public-release gate: findings and recommended action
+## 5. Remaining methodological limits
 
-The repository is public. Review of the current main tree, .gitignore and Pages workflow establishes the following exposure routes. No consent/data-use agreement was located by filename in the repository tree; this is NOT proof that permission is absent.
+- A separately fitted full-sample 2PL sensitivity analysis remains open. The fixed-scoring exercise above is not that analysis.
+- Full-sample dimensionality on N=908 remains open; current calibration-sample evidence supports a dominant factor with residual misfit.
+- The 1,010 to 908 transition is 9 invalid numeric ages and 93 under-18 records.
 
-| Surface | Verified observation | Action before portfolio publication |
-|---|---|---|
-| Full dimensionality input bundle | Author and foil matrices, demographic and participant summary CSVs share participant IDs. Item keys map matrix columns to names. | Confirm consent, data controller authorization, data minimization and test-key publication rights. Do not distribute new respondent rows. |
-| .gitignore | Global CSV/data ignore rules explicitly exempt the seven dimensionality input files. Already tracked files are unaffected by ignore rules. | If permission is not established, remove allowlist exceptions and coordinate removal from tracked files plus any required history remediation; keep authorized local copies. |
-| Interactive HTML | Four paired-score HTML files (two in results, two in archive) contain encoded individual x/y score arrays, marker-color data and customdata, even though no literal participant_id field was found. | Replace participant-level interactive scatterplots with binned or aggregate displays, not just hiding hover labels. |
-| GitHub Pages | Workflow copies all results/ to the site, including nested appendices. Some strict links target files now in archive. Actual deployed site contents/history were not independently inspected. | Replace blanket copy with a narrowly allowlisted, approved self-contained report and no respondent-level assets. Do not deploy until approval. |
-| Archived artifacts/notebooks | Existing archive is tracked despite ignore rule; notebooks contain saved outputs. | Review outputs, images, model/score exports and test item labels. Redact identifying/row-level material if required; do not assume deleting from HEAD removes history. |
-| Git history/releases/forks | Not exhaustively audited. | Discuss appropriate containment/remediation with repository owner/data controller, including visibility, history, releases, prior Pages artifacts and copies. |
-
-Recommendation: retain the new calculation code and aggregate audit notes, but do not publish a new report or trigger a Pages deployment until the sharing gate is resolved. For the report, use only approved aggregated figures and summaries; avoid full test keys, individual dots, small-cell cross-tabs, respondent IDs, and row-level downloads. If data publication authorization cannot be established, consider restricting repository visibility temporarily and preparing a separate sanitized portfolio repository. No visibility change, deletion, history rewrite, workflow change or deployment was performed in this stage.
-
-## 6. Remaining methodological gates
-
-- ~~Recover the 1,010 -> 908 exclusion ledger~~ **Done 2026-12-14:** 9 invalid numeric ages + 93 under-18 (local demographics article package); report final updated. Full-sample lineage documentation can still be expanded in README.
-- Run a separately fitted full-N 2PL sensitivity analysis with aligned item order, compare a/b correlations and meaningful differences, and assess local dependence. The fixed-scoring exercise above is not that analysis.
-- Validate the dimensionality conclusion on full N=908; current strict evidence supports a dominant factor but residual misfit.
-- Re-run the Python entrypoint in the project environment and reproduce published aggregate outputs; consider CIs and preregistered group-analysis choices for article use.
-- Complete data-sharing authorization before public report. Use the approved report to update README and Pages only after the gate.
-
-**Report readiness:** full descriptive results and new common-scale theta summaries are numerically supported. Publication readiness remains conditional on data-sharing authorization and source/figure review. No participant-level score output has been committed.

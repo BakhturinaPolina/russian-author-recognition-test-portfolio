@@ -16,9 +16,11 @@ The conventional score is hits minus false alarms. The IRT analysis uses the pat
 
 ## Data and study design
 
-The published 2023 study recruited 800 participants and retained 723 after age, missing-response and foil screening. The published instrument contains 67 author names.
+The 2020 pretest was collected from 14 January to 5 February 2020. The local source file contains 1,035 records. After response-quality screening, 1,010 records remained. Nine records with invalid numeric ages and 93 underage records were then excluded, leaving 908 adults. Descriptive analyses use those 908 adults, 98 author names and 104 foils. Calibration uses the 688 adults who selected at most five foils. Fixed item parameters are then applied to all 908 adults.
 
-The reanalysis starts from 1,010 post-QC records. Nine records with invalid numeric ages and 93 underage records were excluded, leaving 908 adults. Descriptive analyses use those 908 adults, 98 author names and 104 foils. Calibration uses the 688 adults who selected at most five foils. Fixed item parameters are then applied to all 908 adults.
+The published 2023 study analysed an 800-record extract from the same 2020 collection and retained 723 adults. All 800 records in that extract are present in the 1,035-record reanalysis source. The published instrument contains 67 author names.
+
+A later ART and PISA collection was carried out in 2022. Those records are not part of the current IRT reanalysis.
 
 The pretest list contained 213 names (105 authors and 108 foils). After item screening, the reanalysis list contained 202 names.
 
@@ -26,9 +28,11 @@ See [study design and sample lineage](docs/study-design.md).
 
 ## Analytical approach
 
-1. **Test structure.** Item statistics and factor analyses assess whether recognition can be summarised by a single dimension. Current evidence supports a dominant factor, with residual misfit. Full-sample dimensionality remains open.
-2. **Item calibration.** A 2PL model estimates difficulty and discrimination for each of the 98 authors in the 688-person calibration sample.
-3. **Reader scoring.** Those item parameters stay fixed when scoring all 908 adults, placing participants on a common scale. Demographic comparisons in the report are descriptive and unadjusted.
+1. **Data preparation and screening.** Source exports are cleaned, item keys are aligned, and participants with extreme response patterns are removed before the adult sample is defined.
+2. **Exploratory and item-level analysis.** Score distributions, foil rates, and author recognition rates are summarised for the 908 adults.
+3. **Test structure.** Item statistics and factor analyses assess whether recognition can be summarised by a single dimension. Current evidence supports a dominant factor, with residual misfit. Full-sample dimensionality remains open.
+4. **Item calibration.** A 2PL model estimates difficulty and discrimination for each of the 98 authors in the 688-person calibration sample.
+5. **Reader scoring.** Those item parameters stay fixed when scoring all 908 adults, placing participants on a common scale. Demographic comparisons in the report are descriptive and unadjusted.
 
 Exploratory group differences are not confirmatory findings.
 
@@ -37,20 +41,20 @@ Exploratory group differences are not confirmatory findings.
 ```
 README.md
 CITATION.cff
-docs/index.html                 Interactive editorial report
-docs/                           Study design and audit notes
-reports/                        Aggregate inputs and report rebuild sources
+docs/index.html                 Interactive research report
+docs/                           Study design and calibration notes
+reports/                        Aggregate inputs used by the research report
 results/                        Public item-level descriptive tables and figures
 archive/                        Earlier analysis packages
-scripts/                        Preparation, EDA, dimensionality, IRT and report scripts
-data/                           Public item keys and aggregate processed figures
+scripts/                        Screening, EDA, dimensionality, IRT and scoring scripts
+data/                           Public item keys
 ```
 
 Participant-level files are kept locally and are not part of the public tree.
 
 ## Reproducibility and data availability
 
-The public repository includes code for data preparation, exploratory analysis, dimensionality assessment, IRT calibration, and reader scoring, together with item-level aggregates and model summaries. The interactive report presents the results of these analyses.
+The public repository includes code for participant screening, exploratory analysis, dimensionality assessment, IRT calibration, and reader scoring, together with item-level aggregates and model summaries. The interactive report presents the results of these analyses.
 
 Repeating cleaning, calibration or scoring requires restricted participant responses and the Python and R environments. The public materials support inspection of the reported aggregates and reconstruction of the item curves from the published 2PL parameters. They do not support a full reproduction of the original participant-level analysis.
 
@@ -71,6 +75,5 @@ Please cite this repository when using its software, and cite the 2023 adaptatio
 ## Documentation
 
 - [Study design and sample lineage](docs/study-design.md)
-- [Fixed calibration and release audit](docs/FIXED_CALIBRATION_AND_RELEASE_AUDIT.md)
-- [Public materials review](docs/portfolio-audit.md)
-- [Report evidence map](docs/REPORT_EVIDENCE_MAP.md)
+- [Fixed calibration and scoring checks](docs/FIXED_CALIBRATION_AND_RELEASE_AUDIT.md)
+- [Analysis stages](scripts/ANALYSIS_STAGE_NOTEBOOK_MAP.md)
