@@ -66,7 +66,7 @@ Participant-level data are not distributed.
 
 - Chernova, D. A., & Bakhturina, P. V. (2023). Method of print exposure assessment: Application in psycholinguistics and adaptation for the Russian language. *Vestnik of Saint Petersburg University. Language and Literature, 20*(4), 872–887. https://doi.org/10.21638/spbu09.2023.412
 - Moore, M., & Gordon, P. C. (2015). Reading ability and print exposure: Item response theory analysis of the Author Recognition Test. *Behavior Research Methods, 47*, 1095–1109. https://doi.org/10.3758/s13428-014-0534-3
-- Published 67-name instrument: https://osf.io/jex36
+- Published 67-name instrument: described in the 2023 publication, https://doi.org/10.21638/spbu09.2023.412. The OSF download cited in that article is no longer available.
 
 The original Moore and Gordon instrument and third-party articles are cited here. They are not redistributed as source files. The public repository includes the 98-author and 104-foil item keys and the corresponding item-level tables used in the reanalysis.
 
