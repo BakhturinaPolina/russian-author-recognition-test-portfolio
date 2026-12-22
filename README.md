@@ -4,9 +4,9 @@ The Author Recognition Test estimates print exposure from recognition of authors
 
 A test written for English-speaking readers cannot simply be translated, because the names people encounter depend on their literary environment. The Russian adaptation therefore used a new list of authors and plausible foils. The 2023 publication selected a 67-name version from that work ([Chernova & Bakhturina, 2023](https://doi.org/10.21638/spbu09.2023.412)).
 
-This repository reports a later psychometric reanalysis of the Russian instrument. It asks whether recognition can be summarised by one dimension, how precisely the test measures readers at different levels of exposure, and how conventional scoring compares with item response theory (IRT). The published study and the reanalysis are distinct: sample overlap has not been established.
+This repository reports a later psychometric reanalysis of the Russian instrument. It asks whether recognition can be summarised by one dimension, how precisely the test measures readers at different levels of exposure, and how conventional scoring compares with item response theory (IRT).
 
-**[Open the interactive research report](docs/index.html)**
+**[Open the interactive research report](https://bakhturinapolina.github.io/russian-author-recognition-test-portfolio/)**
 
 ## Research background
 
@@ -50,19 +50,11 @@ Participant-level files are kept locally and are not part of the public tree.
 
 ## Reproducibility and data availability
 
-The public repository includes analysis scripts, item-level aggregates, archived model summaries and the interactive report. The report can be opened locally without participant data.
-
-To rebuild the earlier aggregate HTML report from the saved estimates:
-
-```bash
-python3 scripts/report/build_art_research_report.py
-```
-
-That command writes `reports/art_research_report_final.html`. The canonical portfolio report is `docs/index.html`.
+The public repository includes code for data preparation, exploratory analysis, dimensionality assessment, IRT calibration, and reader scoring, together with item-level aggregates and model summaries. The interactive report presents the results of these analyses.
 
 Repeating cleaning, calibration or scoring requires restricted participant responses and the Python and R environments. The public materials support inspection of the reported aggregates and reconstruction of the item curves from the published 2PL parameters. They do not support a full reproduction of the original participant-level analysis.
 
-Participant data must remain private. GitHub Pages is not enabled.
+Participant-level data are not distributed.
 
 ## Publications and references
 
